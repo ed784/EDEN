@@ -1,5 +1,5 @@
 EDEN 
-Information Security 
+Cyber Security 
 
 AREAS OF INTEREST 
 - Network Security
